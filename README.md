@@ -25,3 +25,15 @@ Follow these steps to set up and run the diagnostic engine on your own machine:
 You must have Python 3.x installed. You can verify this by opening your terminal and typing:
 ```bash
 python3 --version
+##2. Clone the Repository
+Download the code to your local machine:
+git clone [https://github.com/neetamaan20-cloud/VocalNeuro-AI.git](https://github.com/neetamaan20-cloud/VocalNeuro-AI.git)
+cd VocalNeuro-AI
+##3. Install Dependencies
+Run this command to install the necessary processing and AI libraries (no Admin access required)
+pip3 install -r requirements.txt
+##4. Execute the Analysis
+-##Launch the AI engine to start the data fetching, training, and diagnostic reporting:
+python3 vocal_neuro_engine.py
+##5. Verify the Results
+Once the script finishes, look at the terminal output. A successful run will generate a Diagnostic Report showing an accuracy score (typically ~94.87%). This confirms the model has successfully learned to distinguish between healthy vocal samples and those showing Parkinsonian traits.
